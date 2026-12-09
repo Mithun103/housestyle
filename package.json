@@ -1,0 +1,32 @@
+{
+  "name": "housestyle",
+  "version": "1.0.0",
+  "description": "Learns your codebase's real coding conventions and checks staged changes against them. Adds /learn-codebase and /check-staged to Antigravity and Claude Code.",
+  "bin": {
+    "housestyle": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/smoke.js"
+  },
+  "files": [
+    "bin",
+    "templates",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": [
+    "antigravity",
+    "claude-code",
+    "agent-skill",
+    "code-review",
+    "conventions",
+    "style-guide",
+    "consistency",
+    "cli"
+  ],
+  "license": "MIT"
+}
